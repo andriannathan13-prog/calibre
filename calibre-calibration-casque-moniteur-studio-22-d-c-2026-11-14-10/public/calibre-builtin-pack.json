@@ -1,0 +1,2898 @@
+{
+  "format": "calibre-full-pack",
+  "version": 1,
+  "exportedAt": "2026-12-22T08:11:50.520Z",
+  "builtinCount": 51,
+  "profiles": [
+    {
+      "id": "beyer-dt770-250",
+      "brand": "Beyerdynamic",
+      "model": "DT 770 Pro (250 Ω)",
+      "category": "headphone",
+      "subtype": "Fermé · 250 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Réduit le creux vers 3.8 kHz, maîtrise le pic sibilant autour de 8.4 kHz et équilibre le sub-grave.",
+      "bands": [
+        {
+          "id": "dt770_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 105,
+          "gain": -2.5,
+          "q": 0.71
+        },
+        {
+          "id": "dt770_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 210,
+          "gain": 2.2,
+          "q": 1.8
+        },
+        {
+          "id": "dt770_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 680,
+          "gain": -0.8,
+          "q": 1.2
+        },
+        {
+          "id": "dt770_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 3700,
+          "gain": 3.6,
+          "q": 2.6
+        },
+        {
+          "id": "dt770_5",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 5800,
+          "gain": -3.2,
+          "q": 4
+        },
+        {
+          "id": "dt770_6",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 8400,
+          "gain": -5.8,
+          "q": 4.2
+        },
+        {
+          "id": "dt770_7",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 11000,
+          "gain": -2.2,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "beyer-dt770-80",
+      "brand": "Beyerdynamic",
+      "model": "DT 770 Pro (80 Ω)",
+      "category": "headphone",
+      "subtype": "Fermé · 80 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Dompte la rondeur du grave propre à la version 80 Ω et lisse le haut-aigu.",
+      "bands": [
+        {
+          "id": "dt77080_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 95,
+          "gain": -3.2,
+          "q": 0.71
+        },
+        {
+          "id": "dt77080_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 220,
+          "gain": 1.8,
+          "q": 1.6
+        },
+        {
+          "id": "dt77080_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 3500,
+          "gain": 3.1,
+          "q": 2.4
+        },
+        {
+          "id": "dt77080_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 6000,
+          "gain": -2.6,
+          "q": 3.8
+        },
+        {
+          "id": "dt77080_5",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 8600,
+          "gain": -4.8,
+          "q": 3.6
+        },
+        {
+          "id": "dt77080_6",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 12000,
+          "gain": -1.8,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "beyer-dt990-250",
+      "brand": "Beyerdynamic",
+      "model": "DT 990 Pro (250 Ω)",
+      "category": "headphone",
+      "subtype": "Ouvert · 250 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Corrige la signature en V marquée : adoucit les 8-10 kHz brillants et ramène le médium en avant.",
+      "bands": [
+        {
+          "id": "dt990_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 100,
+          "gain": -3,
+          "q": 0.71
+        },
+        {
+          "id": "dt990_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 165,
+          "gain": -2.4,
+          "q": 1.4
+        },
+        {
+          "id": "dt990_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 720,
+          "gain": 1.2,
+          "q": 1.1
+        },
+        {
+          "id": "dt990_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 2400,
+          "gain": 1.8,
+          "q": 1.8
+        },
+        {
+          "id": "dt990_5",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 5900,
+          "gain": -3.4,
+          "q": 3.2
+        },
+        {
+          "id": "dt990_6",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 8500,
+          "gain": -6.2,
+          "q": 3.8
+        },
+        {
+          "id": "dt990_7",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 11500,
+          "gain": -3.5,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "beyer-dt1990-anal",
+      "brand": "Beyerdynamic",
+      "model": "DT 1990 Pro (Analytique)",
+      "category": "headphone",
+      "subtype": "Ouvert · 250 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Apprivoise la pointe célèbre à 8.2 kHz tout en soutenant légèrement l’extrême grave.",
+      "bands": [
+        {
+          "id": "dt1990_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 75,
+          "gain": 2.2,
+          "q": 0.71
+        },
+        {
+          "id": "dt1990_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 180,
+          "gain": -1.6,
+          "q": 1.5
+        },
+        {
+          "id": "dt1990_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 4100,
+          "gain": 1.5,
+          "q": 2.5
+        },
+        {
+          "id": "dt1990_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 8200,
+          "gain": -6.4,
+          "q": 4.4
+        },
+        {
+          "id": "dt1990_5",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 12000,
+          "gain": -2,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "senn-hd600",
+      "brand": "Sennheiser",
+      "model": "HD 600",
+      "category": "headphone",
+      "subtype": "Ouvert · 300 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Comble la chute sub-grave sous 80 Hz et adoucit la légère présence autour de 3.3 kHz.",
+      "bands": [
+        {
+          "id": "hd600_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 90,
+          "gain": 4.8,
+          "q": 0.71
+        },
+        {
+          "id": "hd600_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 210,
+          "gain": -1.2,
+          "q": 1.4
+        },
+        {
+          "id": "hd600_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 1350,
+          "gain": -0.8,
+          "q": 1.5
+        },
+        {
+          "id": "hd600_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 3350,
+          "gain": -2.1,
+          "q": 2.2
+        },
+        {
+          "id": "hd600_5",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 5800,
+          "gain": 1.4,
+          "q": 2.4
+        },
+        {
+          "id": "hd600_6",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 10500,
+          "gain": 1.2,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "senn-hd650",
+      "brand": "Sennheiser",
+      "model": "HD 650 / HD 6XX",
+      "category": "headphone",
+      "subtype": "Ouvert · 300 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Renforce le sub-grave, dégraisse le haut-grave à 190 Hz et ouvre le voile dans les aigus.",
+      "bands": [
+        {
+          "id": "hd650_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 88,
+          "gain": 5.2,
+          "q": 0.71
+        },
+        {
+          "id": "hd650_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 190,
+          "gain": -2.3,
+          "q": 1.2
+        },
+        {
+          "id": "hd650_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 1100,
+          "gain": -0.9,
+          "q": 1.4
+        },
+        {
+          "id": "hd650_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 3100,
+          "gain": 1.2,
+          "q": 2
+        },
+        {
+          "id": "hd650_5",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 5400,
+          "gain": 2,
+          "q": 2.4
+        },
+        {
+          "id": "hd650_6",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 9500,
+          "gain": 2.5,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "senn-hd490-prod",
+      "brand": "Sennheiser",
+      "model": "HD 490 Pro (Mixing Pads)",
+      "category": "headphone",
+      "subtype": "Ouvert · 130 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Très proche de la neutralité d’origine : fine extension sub et léger lissage à 5.5 kHz.",
+      "bands": [
+        {
+          "id": "hd490_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 70,
+          "gain": 2.6,
+          "q": 0.71
+        },
+        {
+          "id": "hd490_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 180,
+          "gain": -1,
+          "q": 1.5
+        },
+        {
+          "id": "hd490_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 2600,
+          "gain": 1.1,
+          "q": 2.2
+        },
+        {
+          "id": "hd490_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 5600,
+          "gain": -2.4,
+          "q": 3.8
+        },
+        {
+          "id": "hd490_5",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 11000,
+          "gain": 1,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "at-m50x",
+      "brand": "Audio-Technica",
+      "model": "ATH-M50x",
+      "category": "headphone",
+      "subtype": "Fermé · 38 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Nettoie la bosse du grave à 120 Hz, restaure les bas-médiums et maîtrise le brillant à 4.5-10 kHz.",
+      "bands": [
+        {
+          "id": "m50x_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 100,
+          "gain": -2.8,
+          "q": 0.71
+        },
+        {
+          "id": "m50x_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 155,
+          "gain": -3.1,
+          "q": 1.4
+        },
+        {
+          "id": "m50x_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 460,
+          "gain": 1.8,
+          "q": 1.6
+        },
+        {
+          "id": "m50x_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 2400,
+          "gain": 1.5,
+          "q": 2
+        },
+        {
+          "id": "m50x_5",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 4400,
+          "gain": -2.9,
+          "q": 3.2
+        },
+        {
+          "id": "m50x_6",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 9800,
+          "gain": -3.5,
+          "q": 2.8
+        }
+      ]
+    },
+    {
+      "id": "at-r70x",
+      "brand": "Audio-Technica",
+      "model": "ATH-R70x",
+      "category": "headphone",
+      "subtype": "Ouvert · 470 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Linéarise le grave chaud autour de 180 Hz et apporte un peu d’air au-dessus de 9 kHz.",
+      "bands": [
+        {
+          "id": "r70x_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 70,
+          "gain": 3.2,
+          "q": 0.71
+        },
+        {
+          "id": "r70x_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 180,
+          "gain": -2.1,
+          "q": 1.2
+        },
+        {
+          "id": "r70x_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 3200,
+          "gain": 1.4,
+          "q": 2.1
+        },
+        {
+          "id": "r70x_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 5900,
+          "gain": -1.8,
+          "q": 3.5
+        },
+        {
+          "id": "r70x_5",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 9500,
+          "gain": 2,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "sony-mdr7506",
+      "brand": "Sony",
+      "model": "MDR-7506",
+      "category": "headphone",
+      "subtype": "Fermé · 63 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Atténue la dureté typique vers 3.2 kHz et 9 kHz pour un mixage longue durée fidèle.",
+      "bands": [
+        {
+          "id": "mdr_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 80,
+          "gain": 2.2,
+          "q": 0.71
+        },
+        {
+          "id": "mdr_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 250,
+          "gain": -1.9,
+          "q": 1.5
+        },
+        {
+          "id": "mdr_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 1000,
+          "gain": 1.4,
+          "q": 1.3
+        },
+        {
+          "id": "mdr_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 3200,
+          "gain": -4.2,
+          "q": 2.6
+        },
+        {
+          "id": "mdr_5",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 5400,
+          "gain": -2.5,
+          "q": 3.4
+        },
+        {
+          "id": "mdr_6",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 9200,
+          "gain": -4.6,
+          "q": 3
+        }
+      ]
+    },
+    {
+      "id": "akg-k702",
+      "brand": "AKG",
+      "model": "K702",
+      "category": "headphone",
+      "subtype": "Ouvert · 62 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Remonte le sous-grave léger du K702 et calme la pointe analytique vers 2.1 kHz et 7 kHz.",
+      "bands": [
+        {
+          "id": "k702_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 95,
+          "gain": 5.4,
+          "q": 0.71
+        },
+        {
+          "id": "k702_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 210,
+          "gain": -1.2,
+          "q": 1.4
+        },
+        {
+          "id": "k702_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 2150,
+          "gain": -2.6,
+          "q": 2.2
+        },
+        {
+          "id": "k702_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 6800,
+          "gain": -3.4,
+          "q": 3.4
+        },
+        {
+          "id": "k702_5",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 11000,
+          "gain": 0.9,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "focal-clear-mg",
+      "brand": "Focal",
+      "model": "Clear Mg Professional",
+      "category": "headphone",
+      "subtype": "Ouvert · 55 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Fine retouche pour un équilibre mastering : dégraisse 150 Hz et réveille la zone 3-10 kHz.",
+      "bands": [
+        {
+          "id": "fcm_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 65,
+          "gain": 2.1,
+          "q": 0.71
+        },
+        {
+          "id": "fcm_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 145,
+          "gain": -1.5,
+          "q": 1.6
+        },
+        {
+          "id": "fcm_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 1200,
+          "gain": -1.4,
+          "q": 2.4
+        },
+        {
+          "id": "fcm_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 3600,
+          "gain": 1.8,
+          "q": 2.2
+        },
+        {
+          "id": "fcm_5",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 6200,
+          "gain": -1.5,
+          "q": 3.6
+        },
+        {
+          "id": "fcm_6",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 10000,
+          "gain": 2.2,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "neumann-ndh30",
+      "brand": "Neumann",
+      "model": "NDH 30",
+      "category": "headphone",
+      "subtype": "Ouvert · 120 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Micro-correction de linéarité pour la référence studio ouverte de Neumann.",
+      "bands": [
+        {
+          "id": "ndh30_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 65,
+          "gain": 1.4,
+          "q": 0.71
+        },
+        {
+          "id": "ndh30_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 240,
+          "gain": -0.9,
+          "q": 1.6
+        },
+        {
+          "id": "ndh30_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 3400,
+          "gain": 1.2,
+          "q": 2.5
+        },
+        {
+          "id": "ndh30_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 7600,
+          "gain": -1.9,
+          "q": 4
+        }
+      ]
+    },
+    {
+      "id": "audeze-lcdx",
+      "brand": "Audeze",
+      "model": "LCD-X (2021)",
+      "category": "headphone",
+      "subtype": "Planar ouvert · 20 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Correction classique du creux haut-médium autour de 3.8 kHz sur les transducteurs planaires.",
+      "bands": [
+        {
+          "id": "lcdx_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 75,
+          "gain": 2.8,
+          "q": 0.71
+        },
+        {
+          "id": "lcdx_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 900,
+          "gain": -1.6,
+          "q": 1.6
+        },
+        {
+          "id": "lcdx_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 3700,
+          "gain": 4.4,
+          "q": 1.9
+        },
+        {
+          "id": "lcdx_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 6200,
+          "gain": -2.2,
+          "q": 3.5
+        },
+        {
+          "id": "lcdx_5",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 10500,
+          "gain": 2.4,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "hifiman-sundara",
+      "brand": "HiFiMAN",
+      "model": "Sundara",
+      "category": "headphone",
+      "subtype": "Planar ouvert · 37 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Soutient les infra-basses linéaires, comble le léger creux à 1.9 kHz et lisse les 8-10 kHz.",
+      "bands": [
+        {
+          "id": "sun_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 90,
+          "gain": 4,
+          "q": 0.71
+        },
+        {
+          "id": "sun_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 1900,
+          "gain": 2.2,
+          "q": 2.2
+        },
+        {
+          "id": "sun_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 4600,
+          "gain": -1.4,
+          "q": 3
+        },
+        {
+          "id": "sun_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 8400,
+          "gain": -2.9,
+          "q": 3.6
+        }
+      ]
+    },
+    {
+      "id": "prodipe-pro580",
+      "brand": "Prodipe",
+      "model": "Pro 580",
+      "category": "headphone",
+      "subtype": "Fermé · 32 Ω · Rareté",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Dégraisse la bosse bas-grave/haut-grave (100–240 Hz), clarifie le médium voilé et maîtrise le pic sibilant vers 7 kHz.",
+      "bands": [
+        {
+          "id": "p580_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 80,
+          "gain": 1.8,
+          "q": 0.71
+        },
+        {
+          "id": "p580_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 165,
+          "gain": -4.4,
+          "q": 1.3
+        },
+        {
+          "id": "p580_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 420,
+          "gain": -1.8,
+          "q": 1.6
+        },
+        {
+          "id": "p580_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 1450,
+          "gain": 2.2,
+          "q": 1.5
+        },
+        {
+          "id": "p580_5",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 3200,
+          "gain": 3,
+          "q": 2
+        },
+        {
+          "id": "p580_6",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 7100,
+          "gain": -4.2,
+          "q": 3.4
+        },
+        {
+          "id": "p580_7",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 11000,
+          "gain": -1.8,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "prodipe-pro880",
+      "brand": "Prodipe",
+      "model": "Pro 880",
+      "category": "headphone",
+      "subtype": "Fermé · 32 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Corrige l’assise grave généreuse et équilibre la zone de présence 2.8–4.5 kHz pour un suivi MAO plus neutre.",
+      "bands": [
+        {
+          "id": "p880_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 95,
+          "gain": -2.8,
+          "q": 0.71
+        },
+        {
+          "id": "p880_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 210,
+          "gain": -2.2,
+          "q": 1.5
+        },
+        {
+          "id": "p880_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 1150,
+          "gain": 1.6,
+          "q": 1.4
+        },
+        {
+          "id": "p880_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 3400,
+          "gain": 2.4,
+          "q": 2.1
+        },
+        {
+          "id": "p880_5",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 6800,
+          "gain": -3.5,
+          "q": 3.2
+        },
+        {
+          "id": "p880_6",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 10500,
+          "gain": -1.5,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "superlux-hd681",
+      "brand": "Superlux",
+      "model": "HD 681",
+      "category": "headphone",
+      "subtype": "Semi-ouvert · 32 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Réduit fortement la dureté célèbre entre 6.5 et 10 kHz et rééquilibre le bas-médium creusé.",
+      "bands": [
+        {
+          "id": "sl681_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 90,
+          "gain": -2.4,
+          "q": 0.71
+        },
+        {
+          "id": "sl681_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 260,
+          "gain": 1.9,
+          "q": 1.5
+        },
+        {
+          "id": "sl681_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 1800,
+          "gain": 1.5,
+          "q": 1.8
+        },
+        {
+          "id": "sl681_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 5200,
+          "gain": -3.2,
+          "q": 3
+        },
+        {
+          "id": "sl681_5",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 8400,
+          "gain": -6.5,
+          "q": 3.6
+        },
+        {
+          "id": "sl681_6",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 11500,
+          "gain": -2.8,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "superlux-hd668b",
+      "brand": "Superlux",
+      "model": "HD 668B",
+      "category": "headphone",
+      "subtype": "Semi-ouvert · 56 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Atténue le pic aigu à 8.2 kHz et renforce légèrement les bas-médiums pour éviter un mix trop acide.",
+      "bands": [
+        {
+          "id": "sl668_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 80,
+          "gain": -1.8,
+          "q": 0.71
+        },
+        {
+          "id": "sl668_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 240,
+          "gain": 1.6,
+          "q": 1.6
+        },
+        {
+          "id": "sl668_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 3600,
+          "gain": 1.8,
+          "q": 2.2
+        },
+        {
+          "id": "sl668_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 6000,
+          "gain": -2.8,
+          "q": 3.4
+        },
+        {
+          "id": "sl668_5",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 8300,
+          "gain": -5.6,
+          "q": 3.8
+        },
+        {
+          "id": "sl668_6",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 12000,
+          "gain": -2.2,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "samson-sr850",
+      "brand": "Samson",
+      "model": "SR850",
+      "category": "headphone",
+      "subtype": "Semi-ouvert · 32 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Proche du HD 681 : lisse la brillance fatigante des aigus et recentre les voix dans le médium.",
+      "bands": [
+        {
+          "id": "sr850_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 95,
+          "gain": -2.1,
+          "q": 0.71
+        },
+        {
+          "id": "sr850_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 290,
+          "gain": 1.7,
+          "q": 1.5
+        },
+        {
+          "id": "sr850_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 4400,
+          "gain": -2.4,
+          "q": 2.6
+        },
+        {
+          "id": "sr850_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 8200,
+          "gain": -6,
+          "q": 3.5
+        },
+        {
+          "id": "sr850_5",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 11000,
+          "gain": -2.5,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "behringer-bh470",
+      "brand": "Behringer",
+      "model": "BH470",
+      "category": "headphone",
+      "subtype": "Fermé · 32 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Nettoie le bas-grave gonflé à 140 Hz et ouvre la présence vocale autour de 2.5–4 kHz.",
+      "bands": [
+        {
+          "id": "bh470_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 75,
+          "gain": 1.6,
+          "q": 0.71
+        },
+        {
+          "id": "bh470_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 145,
+          "gain": -4.6,
+          "q": 1.3
+        },
+        {
+          "id": "bh470_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 520,
+          "gain": -1.5,
+          "q": 1.6
+        },
+        {
+          "id": "bh470_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 2400,
+          "gain": 2.8,
+          "q": 1.7
+        },
+        {
+          "id": "bh470_5",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 4900,
+          "gain": 2,
+          "q": 2.4
+        },
+        {
+          "id": "bh470_6",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 9500,
+          "gain": 1.8,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "behringer-hpm1000",
+      "brand": "Behringer",
+      "model": "HPM1000",
+      "category": "headphone",
+      "subtype": "Fermé · 32 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Ramène de la définition dans les médiums/aigus et supprime le côté caverneux autour de 220 Hz.",
+      "bands": [
+        {
+          "id": "hpm_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 80,
+          "gain": 2.8,
+          "q": 0.71
+        },
+        {
+          "id": "hpm_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 220,
+          "gain": -4.8,
+          "q": 1.4
+        },
+        {
+          "id": "hpm_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 900,
+          "gain": 1.6,
+          "q": 1.3
+        },
+        {
+          "id": "hpm_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 3100,
+          "gain": 3.8,
+          "q": 1.8
+        },
+        {
+          "id": "hpm_5",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 7400,
+          "gain": -2.6,
+          "q": 3
+        },
+        {
+          "id": "hpm_6",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 10500,
+          "gain": 2.4,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "tascam-th02",
+      "brand": "Tascam",
+      "model": "TH-02",
+      "category": "headphone",
+      "subtype": "Fermé · 32 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Corrige la bosse bas-médium autour de 180 Hz et adoucit les 5–8 kHz un peu secs.",
+      "bands": [
+        {
+          "id": "th02_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 70,
+          "gain": 2.2,
+          "q": 0.71
+        },
+        {
+          "id": "th02_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 180,
+          "gain": -3.6,
+          "q": 1.4
+        },
+        {
+          "id": "th02_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 1300,
+          "gain": 1.8,
+          "q": 1.5
+        },
+        {
+          "id": "th02_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 3400,
+          "gain": 2.2,
+          "q": 2
+        },
+        {
+          "id": "th02_5",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 6200,
+          "gain": -3.4,
+          "q": 3
+        }
+      ]
+    },
+    {
+      "id": "oneodio-pro10",
+      "brand": "OneOdio",
+      "model": "Pro-10 / Pro-50",
+      "category": "headphone",
+      "subtype": "Fermé DJ/MAO · 32 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Dégraisse fortement la signature très basseuse (90–200 Hz) et réveille la clarté des médiums.",
+      "bands": [
+        {
+          "id": "oo10_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 95,
+          "gain": -4.8,
+          "q": 0.71
+        },
+        {
+          "id": "oo10_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 175,
+          "gain": -3.8,
+          "q": 1.3
+        },
+        {
+          "id": "oo10_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 640,
+          "gain": 1.8,
+          "q": 1.4
+        },
+        {
+          "id": "oo10_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 2600,
+          "gain": 3.2,
+          "q": 1.8
+        },
+        {
+          "id": "oo10_5",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 6500,
+          "gain": -2.8,
+          "q": 3.2
+        },
+        {
+          "id": "oo10_6",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 10000,
+          "gain": 1.4,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "roland-rh5",
+      "brand": "Roland",
+      "model": "RH-5",
+      "category": "headphone",
+      "subtype": "Fermé · 32 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Équilibre le grave rond et apporte un supplément d’air dans le haut du spectre.",
+      "bands": [
+        {
+          "id": "rh5_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 85,
+          "gain": -2.2,
+          "q": 0.71
+        },
+        {
+          "id": "rh5_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 230,
+          "gain": -2.4,
+          "q": 1.5
+        },
+        {
+          "id": "rh5_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 1400,
+          "gain": 1.5,
+          "q": 1.6
+        },
+        {
+          "id": "rh5_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 3600,
+          "gain": 2.2,
+          "q": 2.2
+        },
+        {
+          "id": "rh5_5",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 9500,
+          "gain": 1.8,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "mackie-mc100",
+      "brand": "Mackie",
+      "model": "MC-100",
+      "category": "headphone",
+      "subtype": "Fermé · 32 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Maîtrise le haut-grave un peu épais et rétablit une écoute neutre entre 1 et 4 kHz.",
+      "bands": [
+        {
+          "id": "mc100_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 90,
+          "gain": -2.6,
+          "q": 0.71
+        },
+        {
+          "id": "mc100_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 190,
+          "gain": -2.5,
+          "q": 1.4
+        },
+        {
+          "id": "mc100_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 1250,
+          "gain": 1.7,
+          "q": 1.5
+        },
+        {
+          "id": "mc100_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 3500,
+          "gain": 2,
+          "q": 2.2
+        },
+        {
+          "id": "mc100_5",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 7800,
+          "gain": -3.1,
+          "q": 3.4
+        }
+      ]
+    },
+    {
+      "id": "senn-hd206",
+      "brand": "Sennheiser",
+      "model": "HD 206",
+      "category": "headphone",
+      "subtype": "Fermé · 24 Ω",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Soutient le sub-grave en retrait, débouche les bas-médiums et rend les cymbales plus naturelles.",
+      "bands": [
+        {
+          "id": "hd206_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 75,
+          "gain": 2.8,
+          "q": 0.71
+        },
+        {
+          "id": "hd206_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 210,
+          "gain": -3.2,
+          "q": 1.4
+        },
+        {
+          "id": "hd206_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 1600,
+          "gain": 2,
+          "q": 1.5
+        },
+        {
+          "id": "hd206_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 4200,
+          "gain": 2.2,
+          "q": 2.2
+        },
+        {
+          "id": "hd206_5",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 9000,
+          "gain": -1.8,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "yamaha-hs5",
+      "brand": "Yamaha",
+      "model": "HS5",
+      "category": "monitor",
+      "subtype": "Actif 2 voies · 5\"",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Étend légèrement la réponse dans le bas-grave et calme la bosse caractéristique vers 1.1 kHz.",
+      "bands": [
+        {
+          "id": "hs5_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 88,
+          "gain": 3.8,
+          "q": 0.71
+        },
+        {
+          "id": "hs5_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 260,
+          "gain": -1.6,
+          "q": 1.8
+        },
+        {
+          "id": "hs5_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 1050,
+          "gain": -2.6,
+          "q": 2.2
+        },
+        {
+          "id": "hs5_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 3200,
+          "gain": 1.2,
+          "q": 1.9
+        },
+        {
+          "id": "hs5_5",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 10000,
+          "gain": -1.2,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "yamaha-hs7",
+      "brand": "Yamaha",
+      "model": "HS7",
+      "category": "monitor",
+      "subtype": "Actif 2 voies · 6.5\"",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Corrige la bosse médium à 950 Hz et équilibre le transfert vers le tweeter.",
+      "bands": [
+        {
+          "id": "hs7_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 72,
+          "gain": 2.4,
+          "q": 0.71
+        },
+        {
+          "id": "hs7_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 145,
+          "gain": -1.8,
+          "q": 2.1
+        },
+        {
+          "id": "hs7_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 950,
+          "gain": -2.1,
+          "q": 2
+        },
+        {
+          "id": "hs7_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 2900,
+          "gain": 1,
+          "q": 2.2
+        },
+        {
+          "id": "hs7_5",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 11000,
+          "gain": -1.4,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "yamaha-hs8",
+      "brand": "Yamaha",
+      "model": "HS8",
+      "category": "monitor",
+      "subtype": "Actif 2 voies · 8\"",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Dégraisse le couplage bureau/mur autour de 125 Hz et lisse la présence haut-médium.",
+      "bands": [
+        {
+          "id": "hs8_1",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 68,
+          "gain": -2.2,
+          "q": 2.8
+        },
+        {
+          "id": "hs8_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 128,
+          "gain": -2.5,
+          "q": 2.2
+        },
+        {
+          "id": "hs8_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 880,
+          "gain": -1.7,
+          "q": 2
+        },
+        {
+          "id": "hs8_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 2700,
+          "gain": 0.9,
+          "q": 2.4
+        },
+        {
+          "id": "hs8_5",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 11500,
+          "gain": -1,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "krk-rokit5-g4",
+      "brand": "KRK",
+      "model": "Rokit 5 G4",
+      "category": "monitor",
+      "subtype": "Actif 2 voies · 5\"",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Calme l’accentuation basse à 110 Hz et rétablit la clarté des bas-médiums en proximité.",
+      "bands": [
+        {
+          "id": "krk5_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 95,
+          "gain": -2.4,
+          "q": 0.71
+        },
+        {
+          "id": "krk5_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 135,
+          "gain": -3.2,
+          "q": 1.8
+        },
+        {
+          "id": "krk5_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 480,
+          "gain": 1.5,
+          "q": 1.7
+        },
+        {
+          "id": "krk5_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 2600,
+          "gain": 1.4,
+          "q": 2
+        },
+        {
+          "id": "krk5_5",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 8500,
+          "gain": -1.5,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "focal-alpha65-evo",
+      "brand": "Focal",
+      "model": "Alpha 65 Evo",
+      "category": "monitor",
+      "subtype": "Actif 2 voies · 6.5\"",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Affine la neutralité en réduisant légèrement le haut-grave rond et en lissant 5.5 kHz.",
+      "bands": [
+        {
+          "id": "fa65_1",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 115,
+          "gain": -2.1,
+          "q": 2
+        },
+        {
+          "id": "fa65_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 320,
+          "gain": 0.9,
+          "q": 1.5
+        },
+        {
+          "id": "fa65_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 2200,
+          "gain": 1.1,
+          "q": 2.1
+        },
+        {
+          "id": "fa65_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 5600,
+          "gain": -1.6,
+          "q": 3.2
+        },
+        {
+          "id": "fa65_5",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 11000,
+          "gain": -0.8,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "adam-t7v",
+      "brand": "ADAM Audio",
+      "model": "T7V",
+      "category": "monitor",
+      "subtype": "Actif 2 voies · 7\" · U-ART",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Atténue le bas-grave généreux de l’évent arrière et maîtrise le brillant du ruban U-ART.",
+      "bands": [
+        {
+          "id": "t7v_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 82,
+          "gain": -2.2,
+          "q": 0.71
+        },
+        {
+          "id": "t7v_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 160,
+          "gain": -1.8,
+          "q": 1.9
+        },
+        {
+          "id": "t7v_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 1400,
+          "gain": 1.1,
+          "q": 1.8
+        },
+        {
+          "id": "t7v_4",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 9200,
+          "gain": -2.6,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "genelec-8030c",
+      "brand": "Genelec",
+      "model": "8030C",
+      "category": "monitor",
+      "subtype": "Actif 2 voies · 5\"",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Très linéaire en champ libre : correction de bureau légère autour de 160 Hz.",
+      "bands": [
+        {
+          "id": "g8030_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 68,
+          "gain": 1.5,
+          "q": 0.71
+        },
+        {
+          "id": "g8030_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 165,
+          "gain": -1.8,
+          "q": 2.6
+        },
+        {
+          "id": "g8030_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 3200,
+          "gain": -0.7,
+          "q": 2.2
+        }
+      ]
+    },
+    {
+      "id": "neumann-kh120ii",
+      "brand": "Neumann",
+      "model": "KH 120 II",
+      "category": "monitor",
+      "subtype": "Actif 2 voies · 5.25\"",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Référence quasi-plate : micro-correction de couplage acoustique de pièce typique.",
+      "bands": [
+        {
+          "id": "kh120_1",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 140,
+          "gain": -1.5,
+          "q": 2.8
+        },
+        {
+          "id": "kh120_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 290,
+          "gain": 0.7,
+          "q": 2.1
+        },
+        {
+          "id": "kh120_3",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 12000,
+          "gain": -0.5,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "kali-lp6-v2",
+      "brand": "Kali Audio",
+      "model": "LP-6 v2",
+      "category": "monitor",
+      "subtype": "Actif 2 voies · 6.5\"",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Équilibre la légère bosse de raccordement autour de 280 Hz et adoucit 2.5 kHz.",
+      "bands": [
+        {
+          "id": "kali_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 68,
+          "gain": 1.4,
+          "q": 0.71
+        },
+        {
+          "id": "kali_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 275,
+          "gain": -1.7,
+          "q": 2.4
+        },
+        {
+          "id": "kali_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 2400,
+          "gain": -1.3,
+          "q": 2.2
+        },
+        {
+          "id": "kali_4",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 10000,
+          "gain": -0.9,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "jbl-305p",
+      "brand": "JBL",
+      "model": "305P MkII",
+      "category": "monitor",
+      "subtype": "Actif 2 voies · 5\"",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Corrige le bas-grave un peu rond vers 110 Hz et lisse la zone de croisement tweeter.",
+      "bands": [
+        {
+          "id": "jbl_1",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 112,
+          "gain": -2.6,
+          "q": 2.1
+        },
+        {
+          "id": "jbl_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 360,
+          "gain": 1.1,
+          "q": 1.8
+        },
+        {
+          "id": "jbl_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 1900,
+          "gain": 1.4,
+          "q": 2.3
+        },
+        {
+          "id": "jbl_4",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 9500,
+          "gain": -1.6,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "edifier-r1080bt",
+      "brand": "Edifier",
+      "model": "R1080BT",
+      "category": "monitor",
+      "subtype": "Hi-Fi active 2 voies · 4\" · BT",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Atténue la rondeur bas-grave caractéristique vers 135 Hz, réveille le médium (1.8 kHz) et adoucit légèrement le haut-aigu pour un mixage fidèle.",
+      "bands": [
+        {
+          "id": "er1080_1",
+          "enabled": true,
+          "type": "highpass",
+          "freq": 58,
+          "gain": 0,
+          "q": 0.71
+        },
+        {
+          "id": "er1080_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 135,
+          "gain": -3.8,
+          "q": 1.8
+        },
+        {
+          "id": "er1080_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 310,
+          "gain": 1.2,
+          "q": 1.6
+        },
+        {
+          "id": "er1080_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 1750,
+          "gain": 2.2,
+          "q": 1.8
+        },
+        {
+          "id": "er1080_5",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 4600,
+          "gain": -1.5,
+          "q": 2.6
+        },
+        {
+          "id": "er1080_6",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 9500,
+          "gain": -1.8,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "edifier-r1280t",
+      "brand": "Edifier",
+      "model": "R1280T / R1280DB",
+      "category": "monitor",
+      "subtype": "Hi-Fi active 2 voies · 4\"",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Dégraisse la bosse de l’évent frontal à 125 Hz et équilibre le transfert vers le tweeter à dôme soie.",
+      "bands": [
+        {
+          "id": "er1280_1",
+          "enabled": true,
+          "type": "highpass",
+          "freq": 55,
+          "gain": 0,
+          "q": 0.71
+        },
+        {
+          "id": "er1280_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 125,
+          "gain": -4.1,
+          "q": 1.9
+        },
+        {
+          "id": "er1280_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 280,
+          "gain": 1.3,
+          "q": 1.5
+        },
+        {
+          "id": "er1280_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 1900,
+          "gain": 1.9,
+          "q": 2
+        },
+        {
+          "id": "er1280_5",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 5200,
+          "gain": -1.6,
+          "q": 2.8
+        },
+        {
+          "id": "er1280_6",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 10000,
+          "gain": -1.5,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "edifier-r1700bt",
+      "brand": "Edifier",
+      "model": "R1700BT",
+      "category": "monitor",
+      "subtype": "Hi-Fi active 2 voies · 4\" · DSP",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Calme le haut-grave chaleureux et rééquilibre la légère mise en retrait des voix vers 1.4 kHz.",
+      "bands": [
+        {
+          "id": "er1700_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 75,
+          "gain": 1.5,
+          "q": 0.71
+        },
+        {
+          "id": "er1700_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 140,
+          "gain": -3.4,
+          "q": 1.7
+        },
+        {
+          "id": "er1700_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 1400,
+          "gain": 2,
+          "q": 1.6
+        },
+        {
+          "id": "er1700_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 3800,
+          "gain": -1.4,
+          "q": 2.4
+        },
+        {
+          "id": "er1700_5",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 10500,
+          "gain": -1.2,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "edifier-r1850db",
+      "brand": "Edifier",
+      "model": "R1850DB / R1855DB",
+      "category": "monitor",
+      "subtype": "Hi-Fi active 2 voies · 4\"",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Linéarise le grave généreux à 115 Hz et apporte un peu plus de neutralité dans le haut-médium.",
+      "bands": [
+        {
+          "id": "er1850_1",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 115,
+          "gain": -3.6,
+          "q": 1.9
+        },
+        {
+          "id": "er1850_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 320,
+          "gain": 1.1,
+          "q": 1.6
+        },
+        {
+          "id": "er1850_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 2100,
+          "gain": 1.7,
+          "q": 1.9
+        },
+        {
+          "id": "er1850_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 6200,
+          "gain": -1.9,
+          "q": 3
+        },
+        {
+          "id": "er1850_5",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 11000,
+          "gain": -1,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "edifier-mr4",
+      "brand": "Edifier",
+      "model": "MR4 (Mode Monitor)",
+      "category": "monitor",
+      "subtype": "Compact studio/Hi-Fi · 4\"",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Atténue la légère bosse autour de 180 Hz et compense le léger creux vers 2.8 kHz sur ce modèle très populaire.",
+      "bands": [
+        {
+          "id": "emr4_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 70,
+          "gain": 2.2,
+          "q": 0.71
+        },
+        {
+          "id": "emr4_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 175,
+          "gain": -2.6,
+          "q": 2
+        },
+        {
+          "id": "emr4_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 2800,
+          "gain": 2.1,
+          "q": 2.2
+        },
+        {
+          "id": "emr4_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 5800,
+          "gain": -1.8,
+          "q": 3.2
+        },
+        {
+          "id": "emr4_5",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 11500,
+          "gain": 0.9,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "presonus-eris-e35",
+      "brand": "PreSonus",
+      "model": "Eris E3.5 / Eris 3.5",
+      "category": "monitor",
+      "subtype": "Compact 2 voies · 3.5\"",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Corrige la bosse bas-grave du petit caisson (120 Hz) et équilibre les médiums en écoute de bureau.",
+      "bands": [
+        {
+          "id": "e35_1",
+          "enabled": true,
+          "type": "highpass",
+          "freq": 68,
+          "gain": 0,
+          "q": 0.71
+        },
+        {
+          "id": "e35_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 125,
+          "gain": -3.5,
+          "q": 1.9
+        },
+        {
+          "id": "e35_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 360,
+          "gain": 1.4,
+          "q": 1.6
+        },
+        {
+          "id": "e35_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 1650,
+          "gain": -1.6,
+          "q": 2
+        },
+        {
+          "id": "e35_5",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 4400,
+          "gain": 1.6,
+          "q": 2.4
+        },
+        {
+          "id": "e35_6",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 10000,
+          "gain": -1.8,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "presonus-eris-e45",
+      "brand": "PreSonus",
+      "model": "Eris E4.5",
+      "category": "monitor",
+      "subtype": "Compact 2 voies · 4.5\"",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Réduit la rondeur autour de 130 Hz et adoucit légèrement la zone de présence.",
+      "bands": [
+        {
+          "id": "e45_1",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 130,
+          "gain": -3.1,
+          "q": 2
+        },
+        {
+          "id": "e45_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 380,
+          "gain": 1,
+          "q": 1.7
+        },
+        {
+          "id": "e45_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 2200,
+          "gain": -1.5,
+          "q": 2.2
+        },
+        {
+          "id": "e45_4",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 9500,
+          "gain": -1.4,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "mackie-cr3x-cr4x",
+      "brand": "Mackie",
+      "model": "CR3-X / CR4-X",
+      "category": "monitor",
+      "subtype": "Multimédia / MAO · 3\"–4\"",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Calme le grave gonflé vers 145 Hz et le creux médium pour retrouver une vraie lisibilité de mix.",
+      "bands": [
+        {
+          "id": "mcr_1",
+          "enabled": true,
+          "type": "highpass",
+          "freq": 62,
+          "gain": 0,
+          "q": 0.71
+        },
+        {
+          "id": "mcr_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 145,
+          "gain": -4.6,
+          "q": 1.6
+        },
+        {
+          "id": "mcr_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 520,
+          "gain": 1.6,
+          "q": 1.5
+        },
+        {
+          "id": "mcr_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 2300,
+          "gain": 2.4,
+          "q": 1.9
+        },
+        {
+          "id": "mcr_5",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 9000,
+          "gain": -2,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "maudio-bx3-bx4",
+      "brand": "M-Audio",
+      "model": "BX3 / BX4",
+      "category": "monitor",
+      "subtype": "Compact MAO · 3.5\"–4.5\"",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Dégraisse le bas-grave proche du mur et équilibre la brillance des haut-médiums.",
+      "bands": [
+        {
+          "id": "mbx_1",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 130,
+          "gain": -3.8,
+          "q": 1.8
+        },
+        {
+          "id": "mbx_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 440,
+          "gain": 1.2,
+          "q": 1.6
+        },
+        {
+          "id": "mbx_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 2600,
+          "gain": 1.5,
+          "q": 2.1
+        },
+        {
+          "id": "mbx_4",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 9500,
+          "gain": -1.7,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "audioengine-a2plus",
+      "brand": "Audioengine",
+      "model": "A2+",
+      "category": "monitor",
+      "subtype": "Hi-Fi bureau · 2.75\"",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Supprime la bosse de haut-grave artificielle vers 160 Hz propre aux mini-enceintes Hi-Fi.",
+      "bands": [
+        {
+          "id": "a2p_1",
+          "enabled": true,
+          "type": "highpass",
+          "freq": 65,
+          "gain": 0,
+          "q": 0.71
+        },
+        {
+          "id": "a2p_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 160,
+          "gain": -4.4,
+          "q": 1.8
+        },
+        {
+          "id": "a2p_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 580,
+          "gain": 1.5,
+          "q": 1.6
+        },
+        {
+          "id": "a2p_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 2400,
+          "gain": 1.4,
+          "q": 2
+        },
+        {
+          "id": "a2p_5",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 10000,
+          "gain": -1.2,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "klipsch-r41pm",
+      "brand": "Klipsch",
+      "model": "R-41PM / R-51PM",
+      "category": "monitor",
+      "subtype": "Hi-Fi pavillon · 4\"–5.25\"",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Tempère le haut-médium vif du pavillon Tractrix et calme l’assise grave en V.",
+      "bands": [
+        {
+          "id": "klp_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 95,
+          "gain": -2.5,
+          "q": 0.71
+        },
+        {
+          "id": "klp_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 180,
+          "gain": -1.8,
+          "q": 1.6
+        },
+        {
+          "id": "klp_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 1300,
+          "gain": 1.8,
+          "q": 1.5
+        },
+        {
+          "id": "klp_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 3800,
+          "gain": -2.8,
+          "q": 2.4
+        },
+        {
+          "id": "klp_5",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 8000,
+          "gain": -3.2,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "triangle-borea-br03",
+      "brand": "Triangle",
+      "model": "Borea BR02 / BR03",
+      "category": "monitor",
+      "subtype": "Hi-Fi bibliothèque · 5\"–6.5\"",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Équilibre la chaleur du bas-grave et adoucit légèrement le haut-aigu dynamique de cette référence Hi-Fi française.",
+      "bands": [
+        {
+          "id": "br03_1",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 105,
+          "gain": -2.4,
+          "q": 2
+        },
+        {
+          "id": "br03_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 290,
+          "gain": 0.9,
+          "q": 1.6
+        },
+        {
+          "id": "br03_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 2600,
+          "gain": -1.2,
+          "q": 2
+        },
+        {
+          "id": "br03_4",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 9000,
+          "gain": -1.8,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "bose-companion2",
+      "brand": "Bose",
+      "model": "Companion 2 Series III",
+      "category": "monitor",
+      "subtype": "Multimédia bureau · DSP",
+      "sourceLabel": "Profil indicatif",
+      "notes": "Réduit la coloration chaleureuse (140 Hz) et redonne de la netteté aux voix et transitoires.",
+      "bands": [
+        {
+          "id": "bose2_1",
+          "enabled": true,
+          "type": "highpass",
+          "freq": 72,
+          "gain": 0,
+          "q": 0.71
+        },
+        {
+          "id": "bose2_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 145,
+          "gain": -4.8,
+          "q": 1.6
+        },
+        {
+          "id": "bose2_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 520,
+          "gain": -1.6,
+          "q": 1.5
+        },
+        {
+          "id": "bose2_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 2100,
+          "gain": 2.6,
+          "q": 1.8
+        },
+        {
+          "id": "bose2_5",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 8500,
+          "gain": 2,
+          "q": 0.71
+        }
+      ]
+    },
+    {
+      "id": "custom-flat-blank",
+      "brand": "Universel",
+      "model": "Profil vierge (sur mesure)",
+      "category": "custom",
+      "subtype": "Casque ou Moniteur quelconque",
+      "sourceLabel": "Personnalisable",
+      "notes": "Point de départ parfaitement plat à 0 dB pour sculpter votre propre correction à l’oreille ou à partir d’une mesure.",
+      "bands": [
+        {
+          "id": "flat_1",
+          "enabled": true,
+          "type": "lowshelf",
+          "freq": 90,
+          "gain": 0,
+          "q": 0.71
+        },
+        {
+          "id": "flat_2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 220,
+          "gain": 0,
+          "q": 1.4
+        },
+        {
+          "id": "flat_3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 650,
+          "gain": 0,
+          "q": 1.4
+        },
+        {
+          "id": "flat_4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 2000,
+          "gain": 0,
+          "q": 1.6
+        },
+        {
+          "id": "flat_5",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 4800,
+          "gain": 0,
+          "q": 2.2
+        },
+        {
+          "id": "flat_6",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 10000,
+          "gain": 0,
+          "q": 0.71
+        }
+      ]
+    }
+  ],
+  "simulations": [
+    {
+      "id": "reference",
+      "name": "Référence linéaire",
+      "shortName": "Linéaire",
+      "description": "Aucune simulation d’enceinte ajoutée : écoute fidèle calibrée pour le mixage et le mastering.",
+      "mono": false,
+      "bands": [],
+      "compensationGainDb": 0
+    },
+    {
+      "id": "mixcube",
+      "name": "Moniteur mono type Mixcube",
+      "shortName": "Mixcube",
+      "description": "Enceinte large bande unique centrée sur les médiums pour vérifier la balance voix/batterie et la compatibilité mono.",
+      "mono": true,
+      "bands": [
+        {
+          "type": "highpass",
+          "freq": 115,
+          "gain": 0,
+          "q": 0.78
+        },
+        {
+          "type": "lowpass",
+          "freq": 8200,
+          "gain": 0,
+          "q": 0.71
+        },
+        {
+          "type": "peaking",
+          "freq": 1300,
+          "gain": 3.2,
+          "q": 1.1
+        },
+        {
+          "type": "peaking",
+          "freq": 3400,
+          "gain": -2.5,
+          "q": 1.5
+        }
+      ],
+      "compensationGainDb": -1.5
+    },
+    {
+      "id": "smartphone",
+      "name": "Haut-parleur smartphone",
+      "shortName": "Smartphone",
+      "description": "Bande passante restreinte typique d’un téléphone moderne : vérifiez que vos basses restent lisibles via leurs harmoniques.",
+      "mono": true,
+      "bands": [
+        {
+          "type": "highpass",
+          "freq": 320,
+          "gain": 0,
+          "q": 0.9
+        },
+        {
+          "type": "lowpass",
+          "freq": 9500,
+          "gain": 0,
+          "q": 0.71
+        },
+        {
+          "type": "peaking",
+          "freq": 1900,
+          "gain": 4.5,
+          "q": 1.4
+        },
+        {
+          "type": "peaking",
+          "freq": 4200,
+          "gain": 2,
+          "q": 1.8
+        }
+      ],
+      "compensationGainDb": -2.5
+    },
+    {
+      "id": "car",
+      "name": "Autoradio / Habitacle voiture",
+      "shortName": "Voiture",
+      "description": "Grave généreux accentué par l’habitacle, léger creux bas-médium et aigus présents.",
+      "mono": false,
+      "bands": [
+        {
+          "type": "lowshelf",
+          "freq": 110,
+          "gain": 5.5,
+          "q": 0.71
+        },
+        {
+          "type": "peaking",
+          "freq": 320,
+          "gain": -2.8,
+          "q": 1.2
+        },
+        {
+          "type": "peaking",
+          "freq": 3600,
+          "gain": 2.2,
+          "q": 1.5
+        },
+        {
+          "type": "highshelf",
+          "freq": 10000,
+          "gain": -1.5,
+          "q": 0.71
+        }
+      ],
+      "compensationGainDb": -4
+    },
+    {
+      "id": "club",
+      "name": "Système club / Sono PA",
+      "shortName": "Club / PA",
+      "description": "Énorme énergie sub-grave et présence agressive dans le haut du spectre pour tester la traduction en live.",
+      "mono": false,
+      "bands": [
+        {
+          "type": "lowshelf",
+          "freq": 95,
+          "gain": 6.5,
+          "q": 0.75
+        },
+        {
+          "type": "peaking",
+          "freq": 450,
+          "gain": -2.2,
+          "q": 1
+        },
+        {
+          "type": "peaking",
+          "freq": 2800,
+          "gain": 2.8,
+          "q": 1.4
+        },
+        {
+          "type": "highshelf",
+          "freq": 9000,
+          "gain": 2,
+          "q": 0.71
+        }
+      ],
+      "compensationGainDb": -5.5
+    },
+    {
+      "id": "hifi",
+      "name": "Salon Hi-Fi grand public",
+      "shortName": "Hi-Fi",
+      "description": "Écoute chaleureuse en léger V avec assise grave et aigus soyeux.",
+      "mono": false,
+      "bands": [
+        {
+          "type": "lowshelf",
+          "freq": 100,
+          "gain": 3.4,
+          "q": 0.71
+        },
+        {
+          "type": "peaking",
+          "freq": 620,
+          "gain": -1.2,
+          "q": 1.1
+        },
+        {
+          "type": "highshelf",
+          "freq": 8500,
+          "gain": 2.4,
+          "q": 0.71
+        }
+      ],
+      "compensationGainDb": -2.8
+    },
+    {
+      "id": "laptop",
+      "name": "Ordinateur portable",
+      "shortName": "Laptop",
+      "description": "Petits transducteurs sans infra-grave ni air extrême : utile pour tester la clarté des arrangements pop/électro.",
+      "mono": false,
+      "bands": [
+        {
+          "type": "highpass",
+          "freq": 210,
+          "gain": 0,
+          "q": 0.85
+        },
+        {
+          "type": "lowpass",
+          "freq": 11500,
+          "gain": 0,
+          "q": 0.71
+        },
+        {
+          "type": "peaking",
+          "freq": 1100,
+          "gain": 2.6,
+          "q": 1.3
+        },
+        {
+          "type": "peaking",
+          "freq": 3800,
+          "gain": 1.8,
+          "q": 1.6
+        }
+      ],
+      "compensationGainDb": -1.8
+    }
+  ]
+}

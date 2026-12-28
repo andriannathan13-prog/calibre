@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#0B0D11"/>
+  <rect x="24" y="24" width="464" height="464" rx="76" fill="#10141B" stroke="#22D3EE" stroke-opacity="0.22" stroke-width="4"/>
+  <!-- subtle horizontal 0 dB line -->
+  <line x1="92" y1="256" x2="420" y2="256" stroke="#98A3B3" stroke-opacity="0.28" stroke-width="6" stroke-dasharray="12 10"/>
+  <!-- calibrated acoustic sine/EQ curve -->
+  <path d="M92 276 C132 276 150 184 190 184 C230 184 250 326 294 326 C338 326 356 226 420 226" fill="none" stroke="#22D3EE" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- emerald flat resulting reference nodes -->
+  <circle cx="190" cy="184" r="18" fill="#0B0D11" stroke="#34D399" stroke-width="10"/>
+  <circle cx="294" cy="326" r="18" fill="#0B0D11" stroke="#34D399" stroke-width="10"/>
+</svg>

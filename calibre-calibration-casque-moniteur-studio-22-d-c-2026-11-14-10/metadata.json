@@ -1,0 +1,6 @@
+{
+  "name": "Calibre — Calibration Casque & Moniteur Studio",
+  "description": "Logiciel de calibration acoustique universel pour casques et moniteurs de studio : profil de correction linéaire, phase linéaire FIR, courbes cibles personnalisables, analyse temps réel et export DAW/APO.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
